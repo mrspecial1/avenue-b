@@ -1,0 +1,36 @@
+.bar {
+  background: #2A2820;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.item {
+  padding: 36px 28px;
+  border-right: 1px solid rgba(255, 255, 255, 0.07);
+  text-align: center;
+}
+.item:last-child { border-right: none; }
+
+.num {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 500;
+  color: #C9973A;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.label {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+@media (max-width: 640px) {
+  .bar { grid-template-columns: repeat(2, 1fr); }
+  .item:nth-child(2) { border-right: none; }
+  .item:nth-child(3) { border-top: 1px solid rgba(255, 255, 255, 0.07); }
+}
